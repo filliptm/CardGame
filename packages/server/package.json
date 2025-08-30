@@ -1,0 +1,33 @@
+{
+  "name": "@cardgame/server",
+  "version": "1.0.0",
+  "description": "Card game server application",
+  "main": "./dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx watch src/index.ts",
+    "start": "node dist/index.js",
+    "clean": "rimraf dist",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest"
+  },
+  "dependencies": {
+    "@cardgame/shared": "workspace:*",
+    "@cardgame/game-engine": "workspace:*",
+    "express": "^4.18.2",
+    "socket.io": "^4.7.1",
+    "cors": "^2.8.5",
+    "helmet": "^7.0.0",
+    "winston": "^3.9.0"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.17",
+    "@types/cors": "^2.8.13",
+    "@types/node": "^20.3.2",
+    "rimraf": "^5.0.0",
+    "tsx": "^3.12.7",
+    "typescript": "^5.0.4",
+    "vitest": "^0.32.0"
+  }
+}

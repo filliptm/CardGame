@@ -1,0 +1,38 @@
+{
+  "name": "@cardgame/root",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A modular card game built with TypeScript and Vite",
+  "scripts": {
+    "dev": "concurrently \"pnpm --filter @cardgame/client dev\" \"pnpm --filter @cardgame/server dev\"",
+    "build": "pnpm --filter @cardgame/shared build && pnpm --filter @cardgame/game-engine build && pnpm --filter @cardgame/client build && pnpm --filter @cardgame/server build",
+    "test": "pnpm --filter \"./packages/**\" test",
+    "test:unit": "vitest run",
+    "test:e2e": "playwright test",
+    "lint": "eslint . --ext .ts,.tsx",
+    "lint:fix": "eslint . --ext .ts,.tsx --fix",
+    "typecheck": "pnpm --filter \"./packages/**\" typecheck",
+    "clean": "pnpm --filter \"./packages/**\" clean",
+    "setup": "pnpm install && pnpm build"
+  },
+  "devDependencies": {
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "concurrently": "^8.0.0",
+    "eslint": "^8.40.0",
+    "eslint-config-prettier": "^8.8.0",
+    "eslint-plugin-prettier": "^4.2.1",
+    "husky": "^8.0.3",
+    "lint-staged": "^13.2.2",
+    "prettier": "^2.8.8",
+    "typescript": "^5.0.4",
+    "vitest": "^0.32.0",
+    "@vitest/ui": "^0.32.0",
+    "playwright": "^1.35.0"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  },
+  "packageManager": "pnpm@8.0.0"
+}

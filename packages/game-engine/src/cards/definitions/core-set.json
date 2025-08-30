@@ -1,0 +1,342 @@
+[
+  {
+    "id": "minion_recruit_001",
+    "name": "Recruit",
+    "cost": 1,
+    "type": "MINION",
+    "rarity": "COMMON",
+    "set": "core",
+    "attack": 1,
+    "health": 2,
+    "text": "",
+    "flavourText": "Fresh out of training.",
+    "art": {
+      "image": "/assets/cards/recruit.png",
+      "artist": "Game Artist"
+    },
+    "keywords": [],
+    "abilities": [],
+    "tags": ["vanilla", "starter"],
+    "balanceVersion": 1
+  },
+  {
+    "id": "minion_grunt_002",
+    "name": "Grunt",
+    "cost": 2,
+    "type": "MINION",
+    "rarity": "COMMON",
+    "set": "core",
+    "attack": 2,
+    "health": 3,
+    "text": "",
+    "flavourText": "A basic soldier with standard training.",
+    "art": {
+      "image": "/assets/cards/grunt.png",
+      "artist": "Game Artist"
+    },
+    "keywords": [],
+    "abilities": [],
+    "tags": ["vanilla", "starter"],
+    "balanceVersion": 1
+  },
+  {
+    "id": "minion_soldier_003",
+    "name": "Soldier",
+    "cost": 3,
+    "type": "MINION",
+    "rarity": "COMMON",
+    "set": "core",
+    "attack": 3,
+    "health": 4,
+    "text": "",
+    "flavourText": "Experienced and ready for battle.",
+    "art": {
+      "image": "/assets/cards/soldier.png",
+      "artist": "Game Artist"
+    },
+    "keywords": [],
+    "abilities": [],
+    "tags": ["vanilla", "starter"],
+    "balanceVersion": 1
+  },
+  {
+    "id": "minion_knight_004",
+    "name": "Knight",
+    "cost": 4,
+    "type": "MINION",
+    "rarity": "COMMON",
+    "set": "core",
+    "attack": 4,
+    "health": 5,
+    "text": "",
+    "flavourText": "A noble warrior bound by honor.",
+    "art": {
+      "image": "/assets/cards/knight.png",
+      "artist": "Game Artist"
+    },
+    "keywords": [],
+    "abilities": [],
+    "tags": ["vanilla", "starter"],
+    "balanceVersion": 1
+  },
+  {
+    "id": "minion_guardian_005",
+    "name": "Guardian",
+    "cost": 3,
+    "type": "MINION",
+    "rarity": "COMMON",
+    "set": "core",
+    "attack": 2,
+    "health": 5,
+    "text": "Taunt",
+    "flavourText": "None shall pass!",
+    "art": {
+      "image": "/assets/cards/guardian.png",
+      "artist": "Game Artist"
+    },
+    "keywords": ["TAUNT"],
+    "abilities": [],
+    "tags": ["defensive", "taunt"],
+    "balanceVersion": 1
+  },
+  {
+    "id": "minion_charger_006",
+    "name": "Charger",
+    "cost": 3,
+    "type": "MINION",
+    "rarity": "COMMON",
+    "set": "core",
+    "attack": 3,
+    "health": 2,
+    "text": "Charge",
+    "flavourText": "Strike first, ask questions later.",
+    "art": {
+      "image": "/assets/cards/charger.png",
+      "artist": "Game Artist"
+    },
+    "keywords": ["CHARGE"],
+    "abilities": [],
+    "tags": ["aggressive", "charge"],
+    "balanceVersion": 1
+  },
+  {
+    "id": "minion_shieldbearer_007",
+    "name": "Shieldbearer",
+    "cost": 4,
+    "type": "MINION",
+    "rarity": "COMMON",
+    "set": "core",
+    "attack": 2,
+    "health": 4,
+    "text": "Divine Shield",
+    "flavourText": "Protected by divine magic.",
+    "art": {
+      "image": "/assets/cards/shieldbearer.png",
+      "artist": "Game Artist"
+    },
+    "keywords": ["DIVINE_SHIELD"],
+    "abilities": [],
+    "tags": ["defensive", "divine_shield"],
+    "balanceVersion": 1
+  },
+  {
+    "id": "minion_commander_008",
+    "name": "Commander",
+    "cost": 5,
+    "type": "MINION",
+    "rarity": "COMMON",
+    "set": "core",
+    "attack": 5,
+    "health": 5,
+    "text": "",
+    "flavourText": "A veteran leader of the battlefield.",
+    "art": {
+      "image": "/assets/cards/commander.png",
+      "artist": "Game Artist"
+    },
+    "keywords": [],
+    "abilities": [],
+    "tags": ["vanilla", "mid_game"],
+    "balanceVersion": 1
+  },
+  {
+    "id": "minion_titan_009",
+    "name": "Titan",
+    "cost": 6,
+    "type": "MINION",
+    "rarity": "RARE",
+    "set": "core",
+    "attack": 6,
+    "health": 7,
+    "text": "",
+    "flavourText": "An ancient giant awakened from slumber.",
+    "art": {
+      "image": "/assets/cards/titan.png",
+      "artist": "Game Artist"
+    },
+    "keywords": [],
+    "abilities": [],
+    "tags": ["vanilla", "late_game"],
+    "balanceVersion": 1
+  },
+  {
+    "id": "minion_defender_010",
+    "name": "Defender",
+    "cost": 5,
+    "type": "MINION",
+    "rarity": "COMMON",
+    "set": "core",
+    "attack": 3,
+    "health": 7,
+    "text": "Taunt",
+    "flavourText": "An immovable fortress.",
+    "art": {
+      "image": "/assets/cards/defender.png",
+      "artist": "Game Artist"
+    },
+    "keywords": ["TAUNT"],
+    "abilities": [],
+    "tags": ["defensive", "taunt", "wall"],
+    "balanceVersion": 1
+  },
+  {
+    "id": "spell_bolt_011",
+    "name": "Bolt",
+    "cost": 1,
+    "type": "SPELL",
+    "rarity": "COMMON",
+    "set": "core",
+    "text": "Deal 2 damage to any target.",
+    "flavourText": "A quick strike of energy.",
+    "art": {
+      "image": "/assets/cards/bolt.png",
+      "artist": "Game Artist"
+    },
+    "keywords": [],
+    "abilities": [
+      {
+        "id": "damage_target",
+        "type": "PLAY",
+        "effect": "damage",
+        "parameters": {
+          "amount": 2,
+          "requiresTarget": true
+        }
+      }
+    ],
+    "tags": ["damage", "direct", "cheap"],
+    "balanceVersion": 1
+  },
+  {
+    "id": "spell_strike_012",
+    "name": "Strike",
+    "cost": 2,
+    "type": "SPELL",
+    "rarity": "COMMON",
+    "set": "core",
+    "text": "Deal 3 damage to a minion.",
+    "flavourText": "Precise and deadly.",
+    "art": {
+      "image": "/assets/cards/strike.png",
+      "artist": "Game Artist"
+    },
+    "keywords": [],
+    "abilities": [
+      {
+        "id": "damage_minion",
+        "type": "PLAY",
+        "effect": "damage",
+        "parameters": {
+          "amount": 3,
+          "requiresTarget": true,
+          "targetType": "minion"
+        }
+      }
+    ],
+    "tags": ["damage", "removal"],
+    "balanceVersion": 1
+  },
+  {
+    "id": "spell_fireball_013",
+    "name": "Fireball",
+    "cost": 3,
+    "type": "SPELL",
+    "rarity": "COMMON",
+    "set": "core",
+    "text": "Deal 4 damage to any target.",
+    "flavourText": "A blazing sphere of destruction.",
+    "art": {
+      "image": "/assets/cards/fireball.png",
+      "artist": "Game Artist"
+    },
+    "keywords": [],
+    "abilities": [
+      {
+        "id": "damage_target",
+        "type": "PLAY",
+        "effect": "damage",
+        "parameters": {
+          "amount": 4,
+          "requiresTarget": true
+        }
+      }
+    ],
+    "tags": ["damage", "direct", "fire"],
+    "balanceVersion": 1
+  },
+  {
+    "id": "spell_draw_power_014",
+    "name": "Draw Power",
+    "cost": 2,
+    "type": "SPELL",
+    "rarity": "COMMON",
+    "set": "core",
+    "text": "Draw 2 cards.",
+    "flavourText": "Knowledge is power.",
+    "art": {
+      "image": "/assets/cards/draw_power.png",
+      "artist": "Game Artist"
+    },
+    "keywords": [],
+    "abilities": [
+      {
+        "id": "draw_cards",
+        "type": "PLAY",
+        "effect": "draw",
+        "parameters": {
+          "amount": 2
+        }
+      }
+    ],
+    "tags": ["card_draw", "utility"],
+    "balanceVersion": 1
+  },
+  {
+    "id": "spell_clear_015",
+    "name": "Clear",
+    "cost": 4,
+    "type": "SPELL",
+    "rarity": "RARE",
+    "set": "core",
+    "text": "Destroy all minions with 2 or less Attack.",
+    "flavourText": "A cleansing wave of energy.",
+    "art": {
+      "image": "/assets/cards/clear.png",
+      "artist": "Game Artist"
+    },
+    "keywords": [],
+    "abilities": [
+      {
+        "id": "destroy_weak",
+        "type": "PLAY",
+        "effect": "destroy_conditional",
+        "parameters": {
+          "condition": "attack_lte",
+          "value": 2
+        }
+      }
+    ],
+    "tags": ["board_clear", "removal", "aoe"],
+    "balanceVersion": 1
+  }
+]
